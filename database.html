@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<title>Publiskā datubāze</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index.html">← Atpakaļ</a>
+<h2>Publiskā datubāze</h2>
+
+<button onclick="loadAll()">Rādīt visu</button>
+<button onclick="loadVielas()">Rādīt vielas</button>
+<button onclick="loadInventars()">Rādīt inventāru</button>
+
+<table border="1" id="table">
+<thead>
+<tr>
+<th>ID</th>
+<th>Nosaukums</th>
+<th>Tips</th>
+<th>Apakštips</th>
+<th>Skaits</th>
+<th>Svars</th>
+<th>Komentāri</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+<script>
+async function loadJSON(file){
+    const response = await fetch(file);
+    return await response.json();
+}
+
+function render(data){
+    const tbody = document.querySelector("#table tbody");
+    tbody.innerHTML = "";
+    data.forEach(item=>{
+        tbody.innerHTML += `
+        <tr>
+            <td>${item.id}</td>
+            <td>${item.nosaukums}</td>
+            <td>${item.tips}</td>
+            <td>${item.apakstips}</td>
+            <td>${item.skaits}</td>
+            <td>${item.svars}</td>
+            <td>${item.komentari}</td>
+        </tr>`;
+    });
+}
+
+async function loadAll(){
+    const inv = await loadJSON("inventars.json");
+    const viel = await loadJSON("vielas.json");
+    render(inv.concat(viel));
+}
+
+async function loadVielas(){
+    const viel = await loadJSON("vielas.json");
+    render(viel);
+}
+
+async function loadInventars(){
+    const inv = await loadJSON("inventars.json");
+    render(inv);
+}
+
+loadAll();
+</script>
+
+</body>
+</html>

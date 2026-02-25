@@ -1,0 +1,29 @@
+[
+  {
+    "id": "INV001",
+    "nosaukums": "Kolba",
+    "tips": "Aprīkojums",
+    "apakstips": "Trauks",
+    "skaits": 20,
+    "svars": "-",
+    "komentari": "Stikla kolba"
+  },
+  {
+    "id": "INV002",
+    "nosaukums": "Birete",
+    "tips": "Aprīkojums",
+    "apakstips": "Trauks",
+    "skaits": 15,
+    "svars": "-",
+    "komentari": "Precīziem mērījumiem"
+  },
+  {
+    "id": "INV003",
+    "nosaukums": "Svari",
+    "tips": "Aprīkojums",
+    "apakstips": "Iekārta",
+    "skaits": 5,
+    "svars": "-",
+    "komentari": "Digitālie svari"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "VIE001",
+    "nosaukums": "HCl",
+    "tips": "Viela",
+    "apakstips": "Skābe",
+    "skaits": 10,
+    "svars": 40,
+    "komentari": "Sālsskābe"
+  },
+  {
+    "id": "VIE002",
+    "nosaukums": "Na",
+    "tips": "Viela",
+    "apakstips": "Metāls",
+    "skaits": 25,
+    "svars": 20,
+    "komentari": "Nātrijs"
+  },
+  {
+    "id": "VIE003",
+    "nosaukums": "Fe",
+    "tips": "Viela",
+    "apakstips": "Metāls",
+    "skaits": 50,
+    "svars": 10,
+    "komentari": "Dzelzs"
+  }
+]
